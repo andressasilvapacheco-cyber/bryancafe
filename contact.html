@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">Bryan's Café</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Contact Us</h1>
+      <p>Send us an enquiry or visit one of our branches</p>
+    </section>
+
+    <section class="form-section">
+      <h2>Enquiry Form</h2>
+      <form id="enquiry-form">
+        <input type="text" id="firstName" placeholder="First Name" required>
+        <input type="text" id="lastName" placeholder="Last Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="subject" placeholder="Message Subject" required>
+        <textarea id="message" placeholder="Message Body" rows="5" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Our Branches</h2>
+      <div id="branches-container" class="card-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="footer-text"></p>
+    <a href="privacy.html" target="_blank">Privacy Policy</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

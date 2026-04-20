@@ -1,0 +1,8 @@
+<!ELEMENT branches (branch+)>
+<!ELEMENT branch (address, phone, hours, map)>
+<!ATTLIST branch id CDATA #REQUIRED>
+
+<!ELEMENT address (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>
+<!ELEMENT hours (#PCDATA)>
+<!ELEMENT map (#PCDATA)>

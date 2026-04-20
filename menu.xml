@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE menu SYSTEM "menu.dtd">
+<menu>
+  <item id="1">
+    <name>Big Breakfast</name>
+    <description>Eggs, toast, bacon, sausage, tomato and mushrooms.</description>
+    <price>$18.00</price>
+    <image>https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+
+  <item id="2">
+    <name>Ham and Cheese Sandwich</name>
+    <description>Fresh sandwich with ham, cheese and salad.</description>
+    <price>$10.00</price>
+    <image>https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+
+  <item id="3">
+    <name>Caesar Salad</name>
+    <description>Classic Caesar salad with lettuce, croutons and dressing.</description>
+    <price>$14.00</price>
+    <image>https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+
+  <item id="4">
+    <name>Cappuccino</name>
+    <description>Freshly brewed cappuccino with milk foam.</description>
+    <price>$5.00</price>
+    <image>https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+</menu>

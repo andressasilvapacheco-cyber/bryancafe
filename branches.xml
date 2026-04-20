@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE branches SYSTEM "branches.dtd">
+<branches>
+  <branch id="1">
+    <address>123 George Street, Sydney NSW</address>
+    <phone>02 1234 5678</phone>
+    <hours>Mon-Fri: 7:00 AM - 4:00 PM</hours>
+    <map>https://maps.google.com</map>
+  </branch>
+
+  <branch id="2">
+    <address>45 Queen Street, Melbourne VIC</address>
+    <phone>03 9876 5432</phone>
+    <hours>Mon-Sun: 8:00 AM - 5:00 PM</hours>
+    <map>https://maps.google.com</map>
+  </branch>
+</branches>
